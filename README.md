@@ -2,11 +2,17 @@
 
 [![Live Demo](https://shields.io)](https://streamlit.app)
 [![PyTorch](https://shields.io)](https://pytorch.org)
+[![Test Dice](https://shields.io)](#-quantitative-evaluation-patient-level-holdout)
+[![Test IoU](https://shields.io)](#-quantitative-evaluation-patient-level-holdout)
 
 👉 **[Click Here to Open the Live MRI Segmentation App](https://streamlit.app)**
 
 ## 🩺 Overview & Clinical Motivation
-**Brain Tumor Detector** utilizes a 2D U-Net (31.0M parameters) trained with Soft Dice Loss on the Cheng Brain Tumor Dataset (3,064 MRI slices across 233 patients) to automate tumor boundary segmentation and evaluate pixel overlap. 
+**Brain Tumor Detector** automates tumor boundary segmentation using a **2D U-Net** (31.0M parameters) trained with Soft Dice Loss on the **Cheng Brain Tumor Dataset** (3,064 MRI slices across 233 patients).
+
+## 🎬 End-to-End Backend Pipeline & Predictions
+![Brain Tumor Detector Backend Workflow](backend_workflow.gif)
+![Original MRI vs Expert Ground Truth vs U-Net Prediction](test_predictions_grid.png)
 
 ## 📊 Quantitative Evaluation (Patient-Level Holdout)
 - **Mean Test Dice Score:** 0.7334 (across 521 unseen test slices from 46 patients)
@@ -17,7 +23,9 @@
 ## 🚀 Quickstart
 ```bash
 pip install -r requirements.txt
+python test_data.py
 python -m src.train --data_path ./data/raw/ --dataset_type cheng --epochs 20 --batch_size 16 --device cuda
 streamlit run app.py
 ```
+
 🔗 **Live App URL:** https://streamlit.app
