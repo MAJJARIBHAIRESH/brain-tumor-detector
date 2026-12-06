@@ -2,6 +2,10 @@
 🧠 Brain Tumor Detector — Live MRI Segmentation with 2D U-Net
 
 
+
+
+👉 Click Here to Open Live MRI Segmentation App
+
 🩺 Overview & Clinical Motivation
 
 Manually outlining brain tumors across hundreds of MRI slices is slow and prone to inter-observer variation. Brain Tumor Detector trains a 2D U-Net (31.0M trainable parameters) with Soft Dice Loss on the Cheng Brain Tumor Dataset (3,064 T1-weighted contrast-enhanced MRI slices across 233 patients) to automatically segment tumor boundaries and calculate pixel overlap.
@@ -38,7 +42,6 @@ Metric	Score	Details
 
 🚀 Quickstart
 
-bash
 # 1. Install dependencies
 pip install -r requirements.txt
 
