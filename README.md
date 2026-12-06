@@ -1,11 +1,11 @@
 ﻿# 🧠 Brain Tumor Detector — Live MRI Segmentation with 2D U-Net
 
-[![Live Demo](https://shields.io)]([https://streamlit.app](https://brain-tumor-detector-2hztylqtrmg5d5gk3ycd3z.streamlit.app/)
+[![Live Demo](https://shields.io)]([[https://streamlit.app](https://brain-tumor-detector-2hztylqtrmg5d5gk3ycd3z.streamlit.app/)]
 [![PyTorch](https://shields.io)](https://pytorch.org)
 [![Test Dice](https://shields.io)](#-quantitative-evaluation-patient-level-holdout)
 [![Test IoU](https://shields.io)](#-quantitative-evaluation-patient-level-holdout)
 
-👉 **[Click Here to Open the Live MRI Segmentation App](https://streamlit.app)**
+👉 **[Click Here to Open the Live MRI Segmentation App](https://brain-tumor-detector-2hztylqtrmg5d5gk3ycd3z.streamlit.app/)**
 
 ## 🩺 Overview & Clinical Motivation
 **Brain Tumor Detector** automates tumor boundary segmentation using a **2D U-Net** (31.0M parameters) trained with Soft Dice Loss on the **Cheng Brain Tumor Dataset** (3,064 MRI slices across 233 patients).
