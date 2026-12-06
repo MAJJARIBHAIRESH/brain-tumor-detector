@@ -28,4 +28,4 @@ python -m src.train --data_path ./data/raw/ --dataset_type cheng --epochs 20 --b
 streamlit run app.py
 ```
 
-🔗 **Live App URL:** https://streamlit.app
+🔗 **Live App URL:** https://brain-tumor-detector-2hztylqtrmg5d5gk3ycd3z.streamlit.app/
