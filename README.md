@@ -1,6 +1,6 @@
 ﻿# 🧠 Brain Tumor Detector — Live MRI Segmentation with 2D U-Net
 
-[![Live Demo](https://shields.io)]([https://streamlit.app](https://brain-tumor-detector-2hztylqtrmg5d5gk3ycd3z.streamlit.app/))
+[![Live Demo](https://shields.io)]([https://streamlit.app](https://brain-tumor-detector-2hztylqtrmg5d5gk3ycd3z.streamlit.app/)
 [![PyTorch](https://shields.io)](https://pytorch.org)
 [![Test Dice](https://shields.io)](#-quantitative-evaluation-patient-level-holdout)
 [![Test IoU](https://shields.io)](#-quantitative-evaluation-patient-level-holdout)
